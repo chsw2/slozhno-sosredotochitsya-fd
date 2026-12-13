@@ -17,45 +17,72 @@ html {
 .page { 
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
   background-attachment: fixed;
-  background-color: black ;
+  background-image: var(--backgroung-image);
+  background-size: cover;
+  background-position: center;
+  margin: 0 auto;
+  font-family: var(--font, monospace);
+  font-size: var(--font-size);
+  font-weight: 400;
+  line-height: 23.4px;
 }
 
 .header {
+  min-block-size: 100vh;
+  padding: 20px;
+  display: grid;
+  position: relative;
+  grid-template-rows: 1fr min-content 1fr;
+}
+
+.decorated-zone {
 
 }
 
-decorated-zone {
+.header__theme-menu {
 
 }
 
-header__theme-menu {
+.header__theme-menu-list {
 
 }
 
-header__theme-menu-list {
+.header__theme-menu-item {
 
 }
 
-header__theme-menu-item {
+.header__theme-menu-button {
 
 }
 
-header__theme-menu-button {
+.header__theme-menu-button_type_light {
 
 }
 
-header__theme-menu-button_type_light {
+.header__theme-menu-button_active {
 
 }
 
-header__theme-menu-button_active {
+.header__theme-menu-button_type_auto {
 
 }
 
-header__theme-menu-button_type_auto {
+.header__theme-menu-button_type_dark {
 
 }
 
-header__theme-menu-button_type_dark {
-  
+.pink__bullit {
+
+}
+
+.header__title {
+
+}
+
+.title-style {
+
+}
+
+.header__text {
+
 }
