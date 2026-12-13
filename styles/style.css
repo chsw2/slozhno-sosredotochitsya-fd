@@ -44,7 +44,9 @@ html {
 }
 
 .header__theme-menu-list {
-
+  display: flex;
+  justify-content: center;
+  gap: 10px;
 }
 
 .header__theme-menu-item {
@@ -52,7 +54,11 @@ html {
 }
 
 .header__theme-menu-button {
-
+  padding: 0 13px;
+  color: var(--btn-color);
+  text-align: center;
+  border: 1px #FF0070 hidden;
+  background: transparent;
 }
 
 .header__theme-menu-button_type_light {
