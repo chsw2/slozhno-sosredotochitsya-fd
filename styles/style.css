@@ -86,7 +86,7 @@ html {
 
 }
 
-
+/*REC + розовый кружок*/
 
 .pink__bullit {
   position: absolute;
@@ -124,4 +124,28 @@ html {
 
 .header__text {
 
+}
+
+.angles::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  content: "";
+  border-top: 1px solid var(--btn-color);
+  border-right: 1px solid var(--btn-color);
+  inline-size: 25px;
+  block-size: 25px;
+  margin: 20px;
+}
+
+.angles::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  content: "";
+  border-bottom: 1px solid var(--btn-color);
+  border-left: 1px solid var(--btn-color);
+  inline-size: 25px;
+  block-size: 25px;
+  margin: 20px;
 }
