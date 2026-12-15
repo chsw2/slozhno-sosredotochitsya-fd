@@ -31,7 +31,7 @@ html {
 
 .header {
   min-block-size: 100vh;
-  padding: 20px;
+  padding: 0px;
   display: grid;
   position: relative;
   grid-template-rows: 1fr min-content 1fr;
