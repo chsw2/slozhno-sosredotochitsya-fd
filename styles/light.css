@@ -40,10 +40,6 @@
   .decorative__element {
     display: none;
   }
-
-  .header__theme-menu-button_type_light {
-
-}
   
   .header__theme-menu-button:hover {
     border: 1px solid rgba(50, 49, 45, 0.40);
