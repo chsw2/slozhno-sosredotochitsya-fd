@@ -8,7 +8,7 @@
 html {
   display: block;
   block-size: 100%;
-  padding: 0 30px;
+  padding: 0 auto;
   margin: 0 auto;
   place-items: center;
   background-color: rgba(27, 25, 25, 1);
@@ -30,7 +30,8 @@ html {
 /*хехедер*/
 
 .header {
-  min-block-size: 100vh;
+  block-size: 100vh;
+  min-height: 668px;
   padding: 0px;
   display: grid;
   position: relative;
