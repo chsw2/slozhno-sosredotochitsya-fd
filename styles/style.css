@@ -30,7 +30,7 @@ html {
 /*хехедер*/
 
 .header {
-  block-size: 100vh;
+  block-size: 100dvh;
   min-height: 668px;
   padding: 0px;
   display: grid;
@@ -38,23 +38,24 @@ html {
   grid-template-rows: 1fr min-content 1fr;
 }
 
-.header__stilisation {
-
-}
-
 .header__theme-menu {
-  display: inline-flex;
-  padding-inline-end: 10px;
+  padding-inline-start: 10px;
+  justify-self: end;
+  align-self: start;
 }
 
 .header__theme-menu-list {
+  padding-inline-start: 50px;
   display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
   gap: 10px;
   list-style: none;
 }
 
 .header__theme-menu-item {
-  justify-items: flex-end;
+  justify-self: flex-end;
+  align-self: flex-end;
 }
 
 .header__theme-menu-button {
@@ -84,9 +85,6 @@ html {
 }
 
 
-.header__theme-menu-button_type_auto {
-
-}
 
 /*REC + розовый кружок*/
 
@@ -116,6 +114,8 @@ html {
   filter: drop-shadow(0px 0px 4px var(--accent-color));
 }
 
+/*хедер дальше*/
+
 .header__title {
 
 }
@@ -128,7 +128,7 @@ html {
 
 }
 
-.angles::before {
+.decorative_angles::before {
   position: absolute;
   top: 0;
   right: 0;
@@ -140,7 +140,7 @@ html {
   margin: 20px;
 }
 
-.angles::after {
+.decorative_angles::after {
   position: absolute;
   bottom: 0;
   left: 0;
