@@ -133,20 +133,19 @@ html {
 }
 
 .title-style {
+  padding: 55px 10px 66px 10px;
+}
+
+.header__text {
   background-color:#FF0070;
   color: black;
-  font-family: IBM Plex Mono;
+  font-family: IBM "Plex Mono";
   font-weight: 700;
   font-style: Bold;
   font-size: 18px;
   line-height: 23.4px;
   letter-spacing: 0%;
-  padding: 55px 10px 66px 10px;
-;
-}
-
-.header__text {
-
+  text-wrap: wrap;
 }
 
 .decorative_angles::before {
@@ -171,4 +170,28 @@ html {
   inline-size: 25px;
   block-size: 25px;
   margin: 20px;
+}
+
+.section__why {
+
+}
+
+.why__section-title {
+
+}
+
+.why__section-answer {
+
+}
+
+.why__section-answer-title {
+
+}
+
+.title-style {
+
+}
+
+.why__section-answer-text {
+  
 }
