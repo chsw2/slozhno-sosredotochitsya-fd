@@ -39,13 +39,14 @@ html {
 }
 
 .header__theme-menu {
-  padding-inline-start: 10px;
+  padding-top: 75px;
+  padding-right: 10px;
+  display: flex;
   justify-self: end;
   align-self: start;
 }
 
 .header__theme-menu-list {
-  padding-inline-start: 50px;
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
@@ -54,8 +55,8 @@ html {
 }
 
 .header__theme-menu-item {
-  justify-self: flex-end;
-  align-self: flex-end;
+  justify-self: center;
+  align-self: center;
 }
 
 .header__theme-menu-button {
@@ -117,11 +118,31 @@ html {
 /*хедер дальше*/
 
 .header__title {
+  padding: 65px 10px 0px 10px;
+  font-size: clamp();
+  font-family: IBM "Plex Mono";
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 116px;
+  line-height: 83%;
+  letter-spacing: 0%;
+  color: rgba(219, 0, 255, 1);
+;
+  text-shadow: 4px 4px 0 var(--accent-color);
 
 }
 
 .title-style {
-
+  background-color:#FF0070;
+  color: black;
+  font-family: IBM Plex Mono;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 23.4px;
+  letter-spacing: 0%;
+  padding: 55px 10px 66px 10px;
+;
 }
 
 .header__text {
