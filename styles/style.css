@@ -25,18 +25,17 @@ html {
   font-size: var(--font-size);
   font-weight: 400;
   line-height: 23.4px;
-  outline: 1px solid white;
 }
 
 /*хехедер*/
 
 .header {
+  display: grid;
+  grid-template-rows: 1fr min-content 1fr;
   block-size: 100dvh;
   min-block-size: 668px;
   padding: 0px;
-  display: grid;
   position: relative;
-  grid-template-rows: 1fr min-content 1fr;
 }
 
 .header__theme-menu {
@@ -48,20 +47,19 @@ html {
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
-  gap: 10px;
+  gap: 13px;
   list-style: none;
 }
 
 .header__theme-menu-item {
-  justify-self: center;
-  align-self: center;
+  list-style-type: none;
 }
 
 .header__theme-menu-button {
   padding: 0 13px;
   color: var(--btn-color);
   text-align: center;
-  border: 1px #FF0070 hidden;
+  border: none;
   background: transparent;
 }
 
@@ -75,7 +73,7 @@ html {
 }
 
 .header__theme-menu-button:focus-visible {
-  border-block-end: 1px solid var(--btn-color);
+  border-bottom: 1px solid var(--btn-color);
 }
 
 .header__theme-menu-button:hover {
@@ -89,15 +87,15 @@ html {
 
 .REC__pink-bullit {
   position: absolute;
-  inset-block-start: 0;
-  inset-inline-end: 0;
   content: "";
   display: flex;
+  right: 0px;
+  top: 0px;
   align-items: center;
   gap: 10px;
   color: var(--btn-color);
   text-align: center;
-  padding-inline-end: 8px;
+  padding: 0 8px 0 0;
   text-transform: uppercase;
   margin: 20px;
   z-index: 0;
@@ -126,11 +124,11 @@ html {
   letter-spacing: 0px;
   color: rgba(219, 0, 255, 1);
   text-shadow: 4px 4px 0 var(--accent-color);
+  margin: 55px 10px 66px 10px;
 }
 
 .title-style {
-  margin: 55px 10px 66px 10px;
-  background-color:#FF0070;
+  
 }
 
 .header__text {
@@ -145,11 +143,9 @@ html {
 
 .decorative_angles::before {
   position: absolute;
-  inset-block-start: 0;
-  inset-inline-end: 0;
   content: "";
-  border-block-start: 1px solid var(--btn-color);
-  border-inline-end: 1px solid var(--btn-color);
+  border-top: 1px solid var(--btn-color);
+  border-right: 1px solid var(--btn-color);
   inline-size: 25px;
   block-size: 25px;
   margin: 20px;
@@ -158,11 +154,9 @@ html {
 
 .decorative_angles::after {
   position: absolute;
-  inset-block-end: 0;
-  inset-inline-start: 0;
   content: "";
-  border-block-end: 1px solid var(--btn-color);
-  border-inline-start: 1px solid var(--btn-color);
+  border-left: 1px solid var(--btn-color);
+  border-bottom: 1px solid var(--btn-color);
   inline-size: 25px;
   block-size: 25px;
   margin: 20px;
