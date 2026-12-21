@@ -21,7 +21,7 @@ html {
   background-size: cover;
   background-position: center;
   margin: 0 auto;
-  padding: 10px;
+  padding:  auto;
   font-family: var(--font, monospace);
   font-size: var(--font-size);
   font-weight: 400;
@@ -122,8 +122,7 @@ html {
 
 .header__title {
   padding: 65px 10px 0px 10px;
-  font-size: clamp();
-  font-family: IBM "Plex Mono";
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: 700;
   font-size: 116px;
   line-height: 83%;
@@ -175,7 +174,7 @@ html {
 
 .section__why {
   display: grid;
-  grid-template-columns: 34% 66%;
+  grid-template-columns: 1fr;
   padding-block-start: 60px;
   margin: 0 20px;
 }
@@ -185,12 +184,12 @@ html {
   font-weight: 700;
   line-height: 23.4px;
   font-size: var(--font-size);
-
-
 }
 
 .why__section-answer {
-
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .why__section-answer-title {
