@@ -20,7 +20,7 @@
   --backgroung-image: url(../images/cover-image-light.png);
 }
 
-.theme_light .decorative__element {
+.theme_light .REC__pink-bullit {
   display: none;
 }
 
@@ -37,7 +37,7 @@
     --btn-color:#353430;
     --backgroung-image: url(../images/cover-image-light.png);
   }
-  .decorative__element {
+  .REC__pink-bullit {
     display: none;
   }
   
