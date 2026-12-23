@@ -35,7 +35,7 @@ html {
   grid-template-rows: 1fr min-content 1fr;
   block-size: 100dvh;
   min-block-size: 668px;
-  padding: 0px;
+  padding: 10px;
   margin-block-end: 40px;
   position: relative;
 }
@@ -85,6 +85,7 @@ html {
 .header__theme-menu-button:hover {
   border: 1px solid rgba(255, 0, 112, 0.40);
   cursor: pointer;
+  background-color: var(--nav-hover-color);
 }
 
 
@@ -140,8 +141,7 @@ html {
   font-size: 18px;
   line-height: 1.2;
   letter-spacing: 0px;
-  color: black;
-
+  color: var(--accent-color);
 }
 
 .header__text {

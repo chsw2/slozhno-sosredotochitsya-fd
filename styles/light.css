@@ -18,6 +18,7 @@
   --accent-color: #ff8dcb;
   --btn-color:#353430;
   --backgroung-image: url(../images/cover-image-light.png);
+  --nav-hover-color: none;
 }
 
 .theme_light .REC__pink-bullit {
