@@ -46,7 +46,7 @@ html {
   margin-block-start: 10%;
   text-transform: lowercase;
   text-align: center;
-  margin: 75px 10px 0 0;
+  padding: 75px 10px 0 0;
 }
 
 .header__theme-menu-list {
@@ -103,7 +103,7 @@ html {
   text-align: center;
   padding: 0 8px 0 0;
   text-transform: uppercase;
-  margin: 20px;
+  margin: 16px;
   z-index: 0;
 }
 
@@ -209,5 +209,6 @@ html {
 }
 
 .why__section-answer-text {
+
   
 }
