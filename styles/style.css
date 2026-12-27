@@ -5,14 +5,14 @@
   box-sizing: border-box;
 }
 
-html {
+  html {
   display: block;
   block-size: 100%;
   padding: 0 auto;
   margin: 0 auto;
   place-items: center;
-  background-color: rgba(27, 25, 25, 1);
-}
+  background-color: var(--body-color);
+} 
 
 body {
   font-family: var(--font-family);
@@ -40,10 +40,10 @@ body {
 /*хедер*/
 
 .header {
-  display: grid;
+  /*display: grid;
   grid-template-rows: 1fr min-content 1fr;
   block-size: 100dvh;
-  min-block-size: 668px;
+  min-block-size: 668px;*/
   padding: 0 10px;
   position: relative;
 }
@@ -99,21 +99,15 @@ body {
 
 
 /*REC + розовый кружок*/
-
-.REC__pink-bullit {
-  position: absolute;
+.decorated-zone {
   content: "";
-  display: flex;
-  inset-inline-end: 0;
-  inset-block-start: 0;
-  align-items: center;
-  gap: 10px;
-  color:rgba(255, 0, 112, 1);
-  text-align: center;
-  padding: 0 8px 0 0;
-  text-transform: uppercase;
-  margin: 16px;
-  z-index: 0;
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  border-left: 1px solid var(--corners-color);
+  border-bottom: 1px solid var(--corners-color);
+  left: 20px;
+  bottom: 20px;
 }
 
 .REC__pink-bullit::after {
