@@ -19,13 +19,14 @@ body {
   font-size: 18px;
   font-weight: 400;
   min-inline-size: 375px;
-  max-inline-size: 1024;
+  max-inline-size: 1024px;
   margin: 0 auto;
   block-size: 100%;
 }
 
 .page { 
   /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  
   background-attachment: fixed;
   background-image: var(--background-image);
   background-size: auto 375px;
@@ -33,18 +34,19 @@ body {
   background-color: var(--background-cololr);
   background-repeat: no-repeat;
   margin: 0 auto;
-  color:var(--main-text-color);
+  padding: 0 10px;
+  color:var(--text-color);
   line-height: 23.4px;
 }
 
 /*хедер*/
 
 .header {
-  /*display: grid;
+  display: grid;
   grid-template-rows: 1fr min-content 1fr;
   block-size: 100dvh;
-  min-block-size: 668px;*/
-  padding: 0 10px;
+  min-block-size: 668px;
+  
   position: relative;
 }
 
@@ -98,31 +100,41 @@ body {
 
 
 
-/*REC + розовый кружок*/
-.decorated-zone {
+/*corners*/
+.decorated-zone::before {
   content: "";
   position: absolute;
-  width: 25px;
-  height: 25px;
-  border-left: 1px solid var(--corners-color);
-  border-bottom: 1px solid var(--corners-color);
-  left: 20px;
-  bottom: 20px;
+  inline-size: 25px;
+  block-size: 25px;
+  border-inline-start: 1px solid var(--corners-color);
+  border-block-end: 1px solid var(--corners-color);
+  inset-inline-start: 20px;
+  inset-block-end: 20px;
 }
 
-.REC__pink-bullit::after {
-  display: block;
+.decorated-zone::after {
   content: "";
-  inline-size: 9px;
-  block-size: 9px;
-  box-shadow: 0px 0px 4px 2px rgba(255, 0, 112, 1);
+  position: absolute;
+  inline-size: 25px;
+  block-size: 25px;
+  border-inline-end: 1px solid var(--corners-color);
+  border-block-start: 1px solid var(--corners-color);
+  inset-inline-end: 20px;
+  inset-block-start: 20px;
+}
+
+/*rec*/
+.header__rec::after {
+  content: "";
+  position: absolute;
+  inline-size: 10px;
+  block-size: 10px;
+  margin: -5px -20px 0 0;
   border-radius: 50%;
+  box-shadow: 0 0 4px 2px var(--rec-color);
+  background-color: var(--rec-color);
   inset-block-start: 50%;
   inset-inline-end: 0;
-  background-color: var(--accent-color);
-  fill: var(--accent-color);
-  filter: drop-shadow(0px 0px 4px var(--accent-color));
-  z-index: 2;
 }
 
 /*хедер дальше*/

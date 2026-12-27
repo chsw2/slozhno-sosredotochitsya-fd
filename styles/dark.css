@@ -19,9 +19,10 @@
   --btn-color:#ff0070;
   --backgroung-image: url(../images/cover-image-dark.png);
   --nav-hover-color: rgba(255, 0, 112, 0.4);
+
 }
 
-.theme_dark .REC__pink-bullit {
+.theme_dark .header__rec {
   display: flex;
 }
 
